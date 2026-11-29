@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T02:52:18Z",
+  "generated_at": "2026-11-29T01:28:59Z",
   "items": [
     {
       "title": "Retired employee cannot invoke consumer jurisdiction for gratuity claim; Consumer Commission lacks jurisdiction: Kerala HC",
@@ -7,6 +7,13 @@
       "source": "SCC Online Blog: consumer",
       "group": "consumer",
       "date": "2026-07-07"
+    },
+    {
+      "title": "Justice Satish Chandra Sharma Retires from Supreme Court: A judicial record of balancing rights and accountability",
+      "url": "https://www.scconline.com/blog/post/2026/11/28/justice-satish-chandra-sharma-retires-profile-judgments/",
+      "source": "SCC Online Blog",
+      "group": "general",
+      "date": "2026-11-28"
     },
     {
       "title": "President appoints Justice Sujit Narayan Prasad as Acting Chief Justice of Jharkhand High Court",
@@ -42,13 +49,6 @@
       "source": "SCC Online Blog",
       "group": "general",
       "date": "2026-11-21"
-    },
-    {
-      "title": "Delhi High Court: Aadhaar Card Not Conclusive Proof of Date of Birth; ESIC Records Prevail in Superannuation Dispute",
-      "url": "https://www.scconline.com/blog/post/2026/11/20/delhi-hc-aadhaar-date-of-birth-esic-records-superannuation/",
-      "source": "SCC Online Blog",
-      "group": "general",
-      "date": "2026-11-20"
     }
   ]
 }
